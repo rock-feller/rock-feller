@@ -1,8 +1,9 @@
 - 👋 Hi, Rock here.( @amRockfeller)
-- 👀 Data Scientist at [Morae](https://www.moraeglobal.com/).
-- 📫 Interested in LLM Applications and building Machine Learning models
-- 🌱 hD in Applied Maths soon (Deep Learning for forecasting Dynamical Systems) ...
-- 💞️ Reach out for collaboration on projects that  involve building AI products (LLM Apps) and ... also teaching.
+- 👀 Data Scientist at [Morae](https://www.morae.com/).
+- 📫 Interested in Deep Learning, Inference Engineering and AI Infra
+- 🌱 PhD in Applied Maths (Deep Learning for forecasting Dynamical Systems) ...
+- 💞️ Reach out for collaboration on projects that  involve building AI-native productsand ... also teaching.
+- See my portfolio [here](https://rockefeller-r.vercel.app/).
 - 📫 rockefeller@aims.ac.za
 
 <!---
