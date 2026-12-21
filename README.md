@@ -1,9 +1,10 @@
-- 👋 Hi, Rock here.( @amRockfeller)
-- 👀 Data Scientist at [Morae](https://www.morae.com/).
-- 📫 Interested in Deep Learning, Inference Engineering and AI Infra
+- 👋 Hi, Rock here.( @amRockfeller), Bitter-Lesson pilled
+- 👀 AI Engineer at [Morae](https://www.morae.com/).
+- I hate prompting; I prefer **Programming LMs** and **Context Engineering**
+- 📫 Still interested in Deep Learning, Inference Engineering, and AI Infra
 - 🌱 PhD in Applied Maths (Deep Learning for forecasting Dynamical Systems) ...
 - 💞️ Reach out for collaboration on projects that  involve building AI-native productsand ... also teaching.
-- See my portfolio [here](https://rockefeller-r.vercel.app/).
+- More about me [here](https://rockefeller-r.vercel.app/).
 - 📫 rockefeller@aims.ac.za
 
 <!---
