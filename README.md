@@ -1,6 +1,6 @@
 - 👋 Hi, Rock here.( @amRockfeller), Bitter-Lesson pilled
 - 👀 AI Engineer at [Morae](https://www.morae.com/).
-- I hate prompting; I prefer **Programming LMs** and **Context Engineering**
+- I hate prompting; I prefer **Programming** and **Context Engineering LMs** instead.
 - 📫 Still interested in Deep Learning, Inference Engineering, and AI Infra
 - 🌱 PhD in Applied Maths (Deep Learning for forecasting Dynamical Systems) ...
 - 💞️ Reach out for collaboration on projects that  involve building AI-native productsand ... also teaching.
