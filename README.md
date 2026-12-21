@@ -1,5 +1,5 @@
-- 👋 Hi, Rock here. (@slowconatus on X). Bitter-Lesson pilled
-- 👀 AI Engineer at [Morae](https://www.morae.com/).
+- 👋 Hi, Rock here. (@slowconatus on X).
+- 👀 Bitter-Lesson-pilled AI Engineer at [Morae](https://www.morae.com/).
 - I hate prompting; I prefer **Programming** and **Context Engineering LMs** instead.
 - 📫 Still interested in Deep Learning. It brings back memories from my PhD.
 - **Inference Engineering** and **AI Infra** are topics I am aggresively going after.
